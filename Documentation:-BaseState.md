@@ -18,7 +18,7 @@ BaseState is used in Game. A BaseState pointer in Game is set to the current gam
 
 `SystemManager *systemManager` - Points to the SystemManager for taking and storing data.
 
-`AssetManager *assetManager` - Points to the AssetManager for taking and data.
+`AssetManager *assetManager` - Points to the AssetManager for taking and storing data.
 
 ## Member Functions
 

@@ -44,12 +44,8 @@ BaseState is used in Game. A BaseState pointer in Game is set to the current gam
 
 ### Protected
 
-`void changeState(BaseState *)` - Changes the state.
-
-`void changeState(BaseState *, std::string)` - Changes the state.
-
-`void changeState(BaseState *, int)` - Changes the state.
-
 `int conversionInt(string)` - Changes a string to an int.
 
 `float conversionFloat(string)` - Changes a string to a float.
+
+`float conversionDouble(string)` - Changes a string to a double.

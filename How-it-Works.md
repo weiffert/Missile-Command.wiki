@@ -4,7 +4,7 @@ As said on the home page:
 
 >The entities, properties, and controllers are stored in the `SystemManager`. All data is held by pointers, so anything can be changed anywhere. Furthermore, there are game states which hold entity pointers from the `SystemManager`; these are the necessary entities for the game. Entities can be a part of multiple states.
 
-A firm grasp on this central idea is crucial. Without, this game engine will be useless. The system set up allows for the transferring and editing of data ultimately. There are no temporary changes. Any edit to a property or entity will be permanent. Therefore, all systems in the game-anything held in the `SystemManager`-are initialized before the game will run. 
+A firm grasp on this central idea is crucial. Without it, this game engine will be useless. The system set up allows for the transferring and editing of data ultimately. There are no temporary changes. Any edit to a property or entity will be permanent. Therefore, all systems in the game-anything held in the `SystemManager`-are initialized before the game will run. 
 
 ## Systems
 ### Entities
@@ -37,7 +37,7 @@ States are relatively simple. They contain the necessary entities, and have diff
 
 `StateReInit` is a state that reinitializes entities and properties to their original loaded values. It is a reset state.
 
-There can be more than one of each state. This is not recommended for `StateLoading` and `StateReInit`, but necessary for `StateStatic`, `StateMenu`, and `StateLevel`. It is encouraged, but if possible, initialize as few states as possible.
+There can be more than one of each state. This is not recommended for `StateLoading` and `StateReInit`, but necessary for `StateStatic`, `StateMenu`, and `StateLevel`. It is encouraged to initialize as few states as possible.
 
 ## Data Manipulations
 
@@ -53,7 +53,7 @@ This process or portions of this process allow controllers and states to interac
 
 ### Editing Data
 
-Since all heavy data is passed by reference--meaning that basic data types remain statically held, not dynamic, and data like sprites, textures, etc are dynamically held--any change is made in the whole chain. The pointer to the data may be different, but the data is the same. The changes are continuous across the whole engine. As a good rule, when doing manipulations, try to keep the number of data hoops that are jumped through to get to the data at a minimum. Once the data is gotten, store it temporarily, and push it back. This will significantly help with runtime.
+Since all heavy data is passed by reference--meaning that basic data types remain statically held, not dynamic, and data like sprites, textures, etc are dynamically held--any change is made in the whole chain. The pointer to the data may be different, but the data is the same. The changes are continuous across the whole engine. As a good rule, when doing manipulations, try to keep the number of data hoops that are jumped through to get to the data at a minimum. Once the data is gotten, store it temporarily, and push it back. This will significantly help during runtime.
 
 ### Returning Data
 
